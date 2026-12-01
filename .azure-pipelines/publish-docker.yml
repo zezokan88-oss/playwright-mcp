@@ -123,4 +123,5 @@ extends:
             ACR_CACHE_PREFIX: "playwright.azurecr.io/cached/"
             # The agents cannot reach archive.ubuntu.com, so apt goes through the Azure mirror.
             UBUNTU_MIRROR_PREFIX: "azure."
-            NPMRC_SECRET: "$(Build.SourcesDirectory)/.npmrc"
+            NPMRC_SECRET: "$(
+Build.SourcesDirectory)/.npmrc"
